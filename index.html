@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>thriftx</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+      .jumbotron img{
+        width: 250px;
+        height: 250px;
+      }
+      .card img{
+        height: 180px;
+        object-fit: cover;
+      }
+      .marquee{
+        background-color: dimgrey;
+        color: ghostwhite;
+        padding: 10px 0;
+        font-size: 1.1rem;
+      }
+      .card-body{
+        text-align: center;
+      }
+      #about{
+        padding: 60px 0;
+      }
+      #about h2{
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+      #about p{
+        font-size: 1.1rem;
+      }
+      .btn-wa{
+        background-color: dimgrey;
+        color: white;
+      }
+      .btn-wa:hover{
+        background-color: dimgrey;
+        color: white;
+      }
+    </style>
+  </head>
+  <body id="home">
+    <nav class="navbar navbar-expand-lg bg-secondary fixed-top shadow-sm navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand-flex align-items-center" href="#">
+         <img src="img/logo.png" alt="Logo Toko" width="60" class="me-2 rounded-circle"/>
+         <span>thriftx</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#home">beranda</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">tentang kami</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" id="kategoriDropdown">Kategori produk</a>
+          <ul class="dropdown-menu"aria-labelledby="kategoriDropdown">
+            <li><a class="dropdown-item kategori-item" href="#" data-kategori="semua">semua produk</a></li>
+            <li><a class="dropdown-item kategori-item" href="#" data-kategori="topi">topi</a></li>
+            <li><a class="dropdown-item kategori-item" href="#" data-kategori="baju" >baju</a></li>
+            <li><a class="dropdown-item kategori-item" href="#" data-kategori="celana">celana</a></li>
+            <li><a class="dropdown-item kategori-item" href="#" data-kategori="sepatu">sepatu</a></li>
+          </ul>
+        </li>
+         <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" id="kategoriDropdown">Kontak kami</a>
+          <ul class="dropdown-menu"aria-labelledby="kategoriDropdown">
+            <li>
+              <a  href="https://www.instagram.com/dvprix/" target="_blank"><i class="fa-brands fa-instagram"></i>instagram</a></li>
+            </li>
+          </ul>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="#about">profile saya</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <!--jumbotron-->
+<section class="jumbotron text-center mt-5 pt-5">
+    <img src="img/logo.png" alt="thriftx" class="rounded-circle img-thumnail"/>
+    <h1 class="display-5 mt-3 fw-bold">selamat datang di toko thriftx</h1>
+</section>
+
+    <!--textjalan-->
+<div class="marquee">
+  <marquee behavior="" direction="">tempat belanja barang thrift terbaik - dengan harga yang masuk akal!!</marquee>
+</div>
+  <!--tentang kami-->
+<section id="about" class="bg-white">
+  <div class="container text-center">
+    <h2>tentang kami</h2>
+    <p class="mt-3">
+  <strong>toko ini memberi harga yang masuk akal dan tidak digoreng habis habis, lalu tentu saja barang kami semuanya ori (tetapi ini barang second bukan baru)</strong>
+  <strong>thriftx</strong>
+    </p>
+  </div>
+</section>
+
+    <!--produk-->
+    <section id="kategori" class="bg-light pb-5 pt4">
+      <div class="container">
+        <div class="row text-center mb-4">
+        <div class="col"><h2>produk kami</h2>
+        </div>
+        <div class="row g4" id="produk-list">
+          <!--contoh produk-->
+          <div class="col-md-3 produk" data-kategori="topi">
+            <div class="card">
+              <img src="img/topi.jpeg" alt="topi" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">topi diy patch</h5>
+                <p class="harga-produk">Rp 30.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="topi">
+            <div class="card">
+              <img src="img/topi1.jpeg" alt="topi" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">topi diy studded</h5>
+                <p class="harga-produk">Rp 25.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="topi">
+            <div class="card">
+              <img src="img/topi2.jpeg" alt="topi" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">topi diy printing</h5>
+                <p class="harga-produk">Rp 35.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="topi">
+            <div class="card">
+              <img src="img/topi3.jpeg" alt="topi" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">topi embroidery camo</h5>
+                <p class="harga-produk">Rp 30.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="baju">
+            <div class="card">
+              <img src="img/baju.jpeg" alt="baju" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">baju longsleeve broken white</h5>
+                <p class="harga-produk">Rp 40.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-md-3 produk" data-kategori="baju">
+            <div class="card">
+              <img src="img/baju1.jpeg" alt="baju" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">baju band tee radiohead</h5>
+                <p class="harga-produk">Rp 20.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="baju">
+            <div class="card">
+              <img src="img/baju2.jpeg" alt="baju" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">baju band tee deftones</h5>
+                <p class="harga-produk">Rp 20.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="baju">
+            <div class="card">
+              <img src="img/baju3.jpeg" alt="baju" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">baju (smoking kills)</h5>
+                <p class="harga-produk">Rp 20.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="celana">
+            <div class="card">
+              <img src="img/celana.jpeg" alt="celana" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">celana baggy new york</h5>
+                <p class="harga-produk">Rp 40.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="celana">
+            <div class="card">
+              <img src="img/celana1.jpeg" alt="celana" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">celana baggy hello kitty</h5>
+                <p class="harga-produk">Rp 40.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="celana">
+            <div class="card">
+              <img src="img/celana2.jpeg" alt="celana" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">celana baggy jncos</h5>
+                <p class="harga-produk">Rp 45.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="celana">
+            <div class="card">
+              <img src="img/celana3.jpeg" alt="celana" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">celana baggy skull</h5>
+                <p class="harga-produk">Rp 40.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="sepatu">
+            <div class="card">
+              <img src="img/sepatu.jpeg" alt="sepatu" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">sepatu converse high</h5>
+                <p class="harga-produk">Rp 100.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="sepatu">
+            <div class="card">
+              <img src="img/sepatu1.jpeg" alt="sepatu" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">sepatu adidas samba xlg</h5>
+                <p class="harga-produk">Rp 100.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="sepatu">
+            <div class="card">
+              <img src="img/sepatu2.jpeg" alt="sepatu" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">sepatu vans high</h5>
+                <p class="harga-produk">Rp 100.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 produk" data-kategori="sepatu">
+            <div class="card">
+              <img src="img/sepatu3.jpeg" alt="sepatu" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="nama-produk">sepatu asics onitsuka tiger mexico 66 vin</h5>
+                <p class="harga-produk">Rp 100.000</p>
+                <button class="btn btn-wa pesan-btn"><i class="fab fa-whatsapp"></i>Pesan Via Whatsapp</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!--footer-->
+    <footer class="bg-secondary text-white text-center p-3">
+      <p>
+        @ 2025 thriftx | dibuat dengan
+        <i class="fa-solid fa-heart text-danger"></i> oleh
+        <a href="https://wwwinstagram.com/dvprix/" class="text-white fw-bold">dvprix</a>
+      </p>
+    </footer>
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script>
+      const kategoriLinks = document.querySelectorAll(".kategori-item");
+      const products = document.querySelectorAll(".produk");
+      kategoriLinks.forEach((link) => {
+        link.addEventListener("click", function (e) {
+          e.preventDefault();
+          const kategori = this.dataset.kategori;
+          products.forEach((product) => {
+            if (kategori == "semua" || product.dataset.kategori === kategori) {
+              product.style.display = "block";
+            } else {
+              product.style.display = "none";
+            }
+            document.getElementById("kategori").scrollIntoView({
+              behavior: "smooth",
+            });
+          });
+        });
+      });
+
+      const pesanBtns = document.querySelectorAll(".pesan-btn");
+      pesanBtns.forEach((btn) => {
+        btn.addEventListener("click", function () {
+          const card = this.closest(".card-body");
+          const nama = card.querySelector(".nama-produk").innerText;
+          const harga = card.querySelector(".harga-produk").innerText;
+          const nomorWA = "6281221212010";
+          const pesan = `Halo, saya tertarik membeli *${nama}* dengan harga *${harga}*. Apakah masih tersedia?`;
+          const url = `https://wa.me/${nomorWA}?text=${encodeURIComponent(pesan)}`;
+          window.open(url, "_blank");
+        });
+      });
+    </script>
+  </body>
+</html>
